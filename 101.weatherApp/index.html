@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="weather-app">
+    <h1>Weather App 🌍</h1>
+
+    <div class="search-box">
+      <input type="text" id="locationInput" placeholder="Enter city name">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="city"></h2>
+      <img id="weatherIcon" src="" alt="weather icon">
+      <p id="condition"></p>
+      <h3 id="temperature"></h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
